@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jude Malonga | Cybersecurity & Digital Innovation</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            color: #ffffff;
+            background: url("background.jpg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* OVERLAY */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 20, 30, 0.85);
+            z-index: -1;
+        }
+
+        a {
+            color: #00eaff;
+            text-decoration: none;
+        }
+
+        header {
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(12px);
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        nav a {
+            margin-left: 30px;
+            opacity: 0.85;
+        }
+
+        nav a:hover {
+            opacity: 1;
+        }
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px;
+        }
+
+        .hero-content {
+            display: flex;
+            gap: 60px;
+            max-width: 1100px;
+            align-items: center;
+        }
+
+        .hero-text h2 {
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        .hero-text span {
+            color: #00eaff;
+        }
+
+        .hero-text p {
+            margin-top: 20px;
+            font-size: 18px;
+            opacity: 0.85;
+            max-width: 520px;
+        }
+
+        .hero-image {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        section {
+            padding: 90px 60px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section h3 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #00eaff;
+        }
+
+        section p {
+            font-size: 17px;
+            line-height: 1.7;
+            opacity: 0.85;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.08);
+            padding: 25px;
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+        }
+
+        /* EXPERIENCE */
+        .experience {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .experience img {
+            width: 300px;
+            border-radius: 18px;
+            object-fit: cover;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            opacity: 0.6;
+            font-size: 14px;
+        }
+
+        @media (max-width: 900px) {
+            .hero-content {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .experience {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Jude Malonga</h1>
+    <nav>
+        <a href="#about">À propos</a>
+        <a href="#experience">Expérience</a>
+        <a href="#skills">Compétences</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h2>Jude <span>Malonga</span></h2>
+            <p>
+                Cyber Threat Hunter & consultant en cybersécurité.
+                J’évolue à l’intersection de la sécurité offensive,
+                de la digitalisation et de la stratégie technologique.
+            </p>
+        </div>
+
+        <div class="hero-image">
+            <img src="jude.jpg" alt="Photo de Jude Malonga">
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h3>À propos</h3>
+    <p>
+        Diplômé en sécurité des réseaux et systèmes informatiques,
+        je travaille sur l’anticipation des menaces,
+        la protection des systèmes critiques
+        et la transformation numérique à grande échelle.
+    </p>
+</section>
+
+<section id="experience">
+    <h3>Expérience professionnelle</h3>
+
+    <div class="experience">
+        <img src="totalenergies.jpg" alt="TotalEnergies EP Congo">
+
+        <div class="card">
+            <h4>TotalEnergies EP Congo</h4>
+            <p>
+                <strong>Cybersecurity Consultant / Power Platform Developer</strong><br><br>
+                • Digitalisation des processus métiers<br>
+                • Sécurisation des systèmes et données<br>
+                • Analyse des risques cyber et support SOC<br>
+                • Développement d’outils internes avec Microsoft Power Platform
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h3>Compétences clés</h3>
+    <div class="skills">
+        <div class="card">
+            <h4>Cybersecurity</h4>
+            <p>SOC, Threat Hunting, sécurité offensive & défensive.</p>
+        </div>
+        <div class="card">
+            <h4>Digitalisation</h4>
+            <p>Power Platform, automatisation, optimisation des processus.</p>
+        </div>
+        <div class="card">
+            <h4>Systèmes & Réseaux</h4>
+            <p>Architectures modernes, cloud, infrastructures critiques.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h3>Contact</h3>
+    <p>
+        📞 Téléphone : +242 06 928 21 44 <br><br>
+        📧 Email : malongajude4@gmail.com <br><br>
+        🔗 LinkedIn : https://www.linkedin.com/in/gaudhrel-jude-malonga-ngamba-bb9469297/
+    </p>
+</section>
+
+<footer>
+    © 2025 — Jude Malonga. Tous droits réservés.
+</footer>
+
+</body>
+</html>
